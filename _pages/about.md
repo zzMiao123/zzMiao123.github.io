@@ -39,7 +39,7 @@ Beyond research, I am passionate about transforming concepts from textbooks into
 <div class="interests">
 <b>Research interests:</b> Wearable Haptics · Soft Sensors &amp; Actuators · Human–Robot Interaction · Surgical Robotics<br>
 <b>Highlights:</b> 8 publications, including <b><i>Science</i></b> and <b><i>Nature</i></b>
-<a href="https://scholar.google.com/citations?user=EIWmxl8AAAAJ"><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations" alt="Google Scholar citations" style="vertical-align: middle;"></a>
+<a href="https://scholar.google.com/citations?view_op=list_works&hl=en&hl=en&user=B_GqK6cAAAAJ"><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations" alt="Google Scholar citations" style="vertical-align: middle;"></a>
 </div>
 
 <div class="intro-photo">
